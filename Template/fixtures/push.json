@@ -1,0 +1,11 @@
+{
+  "ref": "refs/heads/main",
+  "before": "0000000000000000000000000000000000000001",
+  "after": "0000000000000000000000000000000000000002",
+  "commits": [
+    { "id": "0000000000000000000000000000000000000002", "message": "Update README", "author": { "name": "The Octocat" } }
+  ],
+  "repository": { "id": 1, "name": "hello-world", "full_name": "octocat/hello-world" },
+  "installation": { "id": 123456 },
+  "sender": { "login": "octocat" }
+}

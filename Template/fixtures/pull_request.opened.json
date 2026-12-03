@@ -1,0 +1,15 @@
+{
+  "action": "opened",
+  "number": 42,
+  "pull_request": {
+    "number": 42,
+    "state": "open",
+    "title": "Add local development guide",
+    "user": { "login": "octocat" },
+    "head": { "ref": "docs/local-dev", "sha": "0000000000000000000000000000000000000001" },
+    "base": { "ref": "main" }
+  },
+  "repository": { "id": 1, "name": "hello-world", "full_name": "octocat/hello-world" },
+  "installation": { "id": 123456 },
+  "sender": { "login": "octocat" }
+}
